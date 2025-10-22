@@ -1,3 +1,12 @@
+/*
+ * @Author: anitak
+ * @Date: 2025-08-21 15:34:02
+ * @LastEditors: anitak
+ * @LastEditTime: 2025-10-21 17:20:52
+ * @Description: 描述信息
+ */
+import '@/app/ui/global.css';
+import { inter } from '@/app/ui/fonts';
 export default function RootLayout({
   children,
 }: {
@@ -5,7 +14,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body className={`${inter.className} antialiased`}>{children}</body>
     </html>
   );
 }
